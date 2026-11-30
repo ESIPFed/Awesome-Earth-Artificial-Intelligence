@@ -228,6 +228,8 @@ Pretrained model weights and primary model repositories for Earth observation, w
 
 * [ZipCheckup](https://zipcheckup.com) - Free ZIP-level environmental safety dataset for 42,000+ US ZIP codes covering water quality, air quality, PFAS contamination, radon, lead, flood risk, and 11 additional verticals. Public REST API and npm/PyPI packages for ML pipelines. CC BY 4.0.
 
+* [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker) [website](https://aisciencetracker.org/) - Open catalog of ~5,400 AI-enabled scientific results, including earth science (seismology and flood dossiers), each linked to its source with an evidence level; static JSON API, remote MCP server and Hugging Face dataset; code MIT, data CC BY 4.0
+
 | ▲ [Top](#awesome-earth-artificial-intelligence) |
 | --- |
 
