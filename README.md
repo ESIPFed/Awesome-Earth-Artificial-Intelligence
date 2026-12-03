@@ -111,6 +111,8 @@ Earth observation, geospatial, weather, and climate software only. Entries are s
 
 * [Microsoft AI for Earth API Platform](https://github.com/microsoft/AIforEarth-API-Platform) - Distributed API hosting for long-running geospatial ML model inference on Azure/Kubernetes
 
+* [NWS NOAA Weather Alerts MCP](https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp) - Remote MCP server for live National Weather Service active alerts, point forecasts, hourly forecasts, and station observations
+
 * :sunglasses: [pygeoweaver](https://github.com/ESIPFed/pygeoweaver) - Python library for AI & geospatial workflow management, FAIRness, tangibility and productivity improvement
 
 * [segment-geospatial (samgeo)](https://github.com/opengeos/segment-geospatial) [docs](https://samgeo.gishub.org/) - Segment Anything Model (SAM) and HQ-SAM for geospatial imagery segmentation
