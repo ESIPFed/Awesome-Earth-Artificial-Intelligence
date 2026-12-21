@@ -330,6 +330,8 @@ Task-specific implementations and Earth-facing applications. Foundation model we
 
 * [Advances on Multimodal Remote Sensing Foundation Models for Earth Observation Downstream Tasks: A Survey](https://www.mdpi.com/2072-4292/17/21/3532) - Open-access review of vision-X multimodal RSFMs
 
+- [Exploring complementarity towards enhanced remote sensing foundation models](https://www.tandfonline.com/doi/full/10.1080/15481603.2026.2775164) - Evaluates feature fusion across four remote sensing foundation models on six benchmarks. [Code](https://github.com/DavidePiccinini98/Complementarity_of_Remote_Sensing_Foundation_Models)
+
 * [Big Earth data analytics: A survey](https://www.tandfonline.com/doi/full/10.1080/20964471.2019.1611175)
 
 * [Adoption of machine learning techniques in ecology and earth science](https://oneecosystem.pensoft.net/article/8621/download/pdf/)
